@@ -1,0 +1,5 @@
+services/absa_model/
+
+__pycache__
+.git
+.env
